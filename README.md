@@ -29,6 +29,3 @@ A modern, full-featured movie booking application built with Flutter. This app p
     * `shimmer`
     * `qr_flutter`
 
-
-    flutter run
-    ```
