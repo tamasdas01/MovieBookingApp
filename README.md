@@ -13,11 +13,6 @@ A modern, full-featured movie booking application built with Flutter. This app p
 * **Real-time Database:** Firestore is used to manage user bookings in real-time.
 * **Payment Integration:** Ready for payment processing using Stripe.
 
-## 📸 Screenshots
-
-| Home Screen                                    | Movie Details                                    | My Bookings                                    | Profile                                    |
-| ---------------------------------------------- | ------------------------------------------------ | ---------------------------------------------- | ------------------------------------------ |
-| *\<-- Add your home_screen.png here -->* | *\<-- Add your detail_screen.png here -->* | *\<-- Add your booking_screen.png here -->* | *\<-- Add your profile_screen.png here -->* |
 
 ## 🛠️ Tech Stack & Packages
 
@@ -34,18 +29,6 @@ A modern, full-featured movie booking application built with Flutter. This app p
     * `shimmer`
     * `qr_flutter`
 
-## 🚀 Getting Started
 
-1.  **Clone the repository:**
-    ```sh
-    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-    ```
-2.  **Install dependencies:**
-    ```sh
-    flutter pub get
-    ```
-3.  **Setup Firebase:** Create a Firebase project and add your `google-services.json` (for Android) and `GoogleService-Info.plist` (for iOS) files.
-4.  **Run the app:**
-    ```sh
     flutter run
     ```
